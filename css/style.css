@@ -230,23 +230,26 @@ nav a.l.on {
 .header-cta {
     margin-left: 7px;
     font-size: 16px;
+    font-weight: 900;
     color: var(--mu);
-    transition: color .2s;
-    background-color: var(--ac);
-    border: none;
+    transition: transform .2s, background .2s;
+    background-color: transparent;
+    border: 2px solid var(--ac);
     border-radius: 20px;
     padding: 9px;
-    color: var(--text);
+    color: var(--ac);
     text-decoration: none;
+    cursor: pointer;
 }
 
 .header-cta:hover {
-    background-color: var(--bd);
-    color: var(--ac);
+    background-color: var(--ac);
+    border-color: var(--ac);
+    color: #fff;
 }
 
 .header-cta span {
-    margin-left: 9px
+    margin-left: 9px;
 }
 
 #menu {
@@ -277,7 +280,7 @@ nav a.l.on {
     height: 340px;
     background: var(--ac);
     top: 8%;
-    right: -80px
+    right: -80px;
 }
 
 .b2 {
@@ -285,23 +288,23 @@ nav a.l.on {
     height: 300px;
     background: var(--ac2);
     bottom: 5%;
-    left: -90px
+    left: -90px;
 }
 
 .hero h1 {
     font-size: clamp(3.2rem, 13vw, 9rem);
     font-weight: 800;
-    letter-spacing: -.03em
+    letter-spacing: -.03em;
 }
 
 .hero h1 span {
-    display: block
+    display: block;
 }
 
 .hero h1 .o {
     margin-left: 120px;
     -webkit-text-stroke: 2px var(--tx);
-    color: transparent
+    color: transparent;
 }
 
 .role {
@@ -316,12 +319,12 @@ nav a.l.on {
     height: 1.1em;
     background: var(--ac);
     vertical-align: -3px;
-    animation: bl 1s steps(1) infinite
+    animation: bl 1s steps(1) infinite;
 }
 
 @keyframes bl {
     50% {
-        opacity: 0
+        opacity: 0;
     }
 }
 
@@ -335,31 +338,31 @@ nav a.l.on {
     font-weight: 600;
     border: 2px solid var(--tx);
     transition: transform .2s, background .2s;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .btn.o {
     background: transparent;
-    color: var(--tx)
+    color: var(--tx);
 }
 
 .btn:hover {
     background: var(--ac);
     border-color: var(--ac);
-    color: #fff
+    color: #fff;
 }
 
 .cta {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
-    margin-top: 26px
+    margin-top: 26px;
 }
 
 .pwrap {
     perspective: 900px;
     display: grid;
-    place-items: center
+    place-items: center;
 }
 
 .photo {
@@ -376,13 +379,13 @@ nav a.l.on {
     transition: transform .15s;
     box-shadow: 18px 18px 0 var(--tx);
     transform-style: preserve-3d;
-    position: relative
+    position: relative;
 }
 
 .photo img {
     width: 100%;
     height: 100%;
-    object-fit: cover
+    object-fit: cover;
 }
 
 .scroll {
@@ -394,7 +397,7 @@ nav a.l.on {
     letter-spacing: .2em;
     text-align: center;
     color: var(--mu);
-    text-decoration: none
+    text-decoration: none;
 }
 
 .scroll span {
@@ -403,27 +406,27 @@ nav a.l.on {
     height: 38px;
     margin: 8px auto 0;
     background: linear-gradient(var(--ac), transparent);
-    animation: dr 1.6s infinite
+    animation: dr 1.6s infinite;
 }
 
 @keyframes dr {
     0% {
         transform: scaleY(0);
-        transform-origin: top
+        transform-origin: top;
     }
 
     50% {
         transform: scaleY(1);
-        transform-origin: top
+        transform-origin: top;
     }
 
     51% {
-        transform-origin: bottom
+        transform-origin: bottom;
     }
 
     100% {
         transform: scaleY(0);
-        transform-origin: bottom
+        transform-origin: bottom;
     }
 }
 
@@ -442,7 +445,7 @@ nav a.l.on {
     letter-spacing: 1px;
     text-decoration: none;
     transition: transform .2s, background .2s;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .text-link span {
@@ -745,12 +748,12 @@ nav a.l.on {
     border: 1px solid var(--bd);
     border-radius: 20px;
     padding: 28px;
-    transition: transform .3s, border-color .3s
+    transition: transform .3s, border-color .3s;
 }
 
 .card:hover {
     transform: translateY(-6px);
-    border-color: var(--ac)
+    border-color: var(--ac);
 }
 
 .stat {
@@ -762,7 +765,7 @@ nav a.l.on {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-top: 14px
+    margin-top: 14px;
 }
 
 .chip {
@@ -771,20 +774,20 @@ nav a.l.on {
     border-radius: 99px;
     font-size: .85rem;
     background: var(--bg2);
-    transition: .2s
+    transition: .2s;
 }
 
 .chip:hover {
     background: var(--ac);
     color: #fff;
-    transform: translateY(-3px) rotate(-2deg)
+    transform: translateY(-3px) rotate(-2deg);
 }
 
 .skills .card h3 {
     font-size: 1.3rem;
     display: flex;
     align-items: center;
-    gap: 10px
+    gap: 10px;
 }
 
 /* projects */
@@ -815,11 +818,11 @@ nav a.l.on {
     grid-template-columns: 1fr 1fr;
     gap: 36px;
     align-items: center;
-    margin-bottom: 84px
+    margin-bottom: 84px;
 }
 
 .proj:nth-child(even) .mock {
-    order: 2
+    order: 2;
 }
 
 .num {
@@ -832,18 +835,18 @@ nav a.l.on {
 
 .proj h3 {
     font-size: clamp(1.7rem, 4vw, 2.6rem);
-    margin: 6px 0 12px
+    margin: 6px 0 12px;
 }
 
 .proj h4 {
     font-size: 1rem;
     margin: 16px 0 4px;
-    color: var(--ac)
+    color: var(--ac);
 }
 
 .proj ul {
     padding-left: 18px;
-    color: var(--mu)
+    color: var(--mu);
 }
 
 .mock {
@@ -852,25 +855,25 @@ nav a.l.on {
     overflow: hidden;
     background: var(--card);
     box-shadow: 10px 10px 0 var(--tx);
-    transition: transform .3s
+    transition: transform .3s;
 }
 
 .mock:hover {
-    transform: translate(-4px, -4px)
+    transform: translate(-4px, -4px);
 }
 
 .mock .bar {
     display: flex;
     gap: 6px;
     padding: 10px 14px;
-    background: var(--tx)
+    background: var(--tx);
 }
 
 .mock .bar i {
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: var(--bg)
+    background: var(--bg);
 }
 
 .mock img {
@@ -884,7 +887,7 @@ nav a.l.on {
     transition: transform .15s;
     box-shadow: 18px 18px 0 var(--tx);
     transform-style: preserve-3d;
-    position: relative
+    position: relative;
 }
 
 .mock img {
@@ -898,7 +901,7 @@ nav a.l.on {
     min-height: 230px;
     display: grid;
     gap: 10px;
-    align-content: start
+    align-content: start;
 }
 
 
@@ -1014,12 +1017,12 @@ nav a.l.on {
     padding-left: 30px;
     border-left: 2px solid var(--bd);
     display: grid;
-    gap: 26px
+    gap: 26px;
 }
 
 .tl .it {
     position: relative;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .tl .it::before {
@@ -1032,13 +1035,13 @@ nav a.l.on {
     border-radius: 50%;
     background: var(--bg);
     border: 3px solid var(--ac);
-    transition: .3s
+    transition: .3s;
 }
 
 .tl .it:hover::before,
 .tl .it.open::before {
     background: var(--ac);
-    transform: scale(1.3)
+    transform: scale(1.3);
 }
 
 .tl .yr {
@@ -1050,18 +1053,18 @@ nav a.l.on {
 
 .tl h3 {
     font-size: 1.25rem;
-    margin: 2px 0
+    margin: 2px 0;
 }
 
 .tl .more {
     max-height: 0;
     overflow: hidden;
     transition: max-height .4s;
-    color: var(--mu)
+    color: var(--mu);
 }
 
 .tl .it.open .more {
-    max-height: 200px
+    max-height: 200px;
 }
 
 /* ----------------------slider-------------------- */
@@ -1169,15 +1172,15 @@ nav a.l.on {
 #contact {
     background: var(--tx);
     color: var(--bg);
-    text-align: center
+    text-align: center;
 }
 
 #contact h2 {
-    font-size: clamp(2.4rem, 9vw, 6.5rem)
+    font-size: clamp(2.4rem, 9vw, 6.5rem);
 }
 
 #contact .mu {
-    color: color-mix(in srgb, var(--bg) 65%, transparent)
+    color: color-mix(in srgb, var(--bg) 65%, transparent);
 }
 
 .cl {
@@ -1185,13 +1188,13 @@ nav a.l.on {
     gap: 12px;
     justify-content: center;
     flex-wrap: wrap;
-    margin-top: 28px
+    margin-top: 28px;
 }
 
 #contact .btn {
     background: var(--bg);
     color: var(--tx);
-    border-color: var(--bg)
+    border-color: var(--bg);
 }
 
 #contact .btn.off {
@@ -1199,7 +1202,7 @@ nav a.l.on {
     cursor: not-allowed;
     background: transparent;
     color: var(--bg);
-    border-style: dashed
+    border-style: dashed;
 }
 
 /* ===== Footer ===== */
@@ -1207,19 +1210,19 @@ nav a.l.on {
     background: var(--bg2);
     border-top: 1px solid var(--bd);
     padding: 72px 0 calc(24px + env(safe-area-inset-bottom, 0px));
-    overflow: hidden
+    overflow: hidden;
 }
 
 .ft-grid {
     display: grid;
     grid-template-columns: 1.6fr 1fr 1fr 1fr;
-    gap: 40px
+    gap: 40px;
 }
 
 .ft-brand p {
     color: var(--mu);
     margin: 14px 0 0;
-    max-width: 340px
+    max-width: 340px;
 }
 
 .ft-status {
@@ -1227,7 +1230,7 @@ nav a.l.on {
     align-items: center;
     gap: 10px;
     font-size: .9rem;
-    color: var(--tx) !important
+    color: var(--tx) !important;
 }
 
 .ft-status .dot {
@@ -1236,16 +1239,16 @@ nav a.l.on {
     border-radius: 50%;
     background: var(--ac2);
     box-shadow: 0 0 0 0 var(--ac2);
-    animation: pulse 2s infinite
+    animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
     70% {
-        box-shadow: 0 0 0 10px transparent
+        box-shadow: 0 0 0 10px transparent;
     }
 
     100% {
-        box-shadow: 0 0 0 0 transparent
+        box-shadow: 0 0 0 0 transparent;
     }
 }
 
@@ -1254,31 +1257,31 @@ nav a.l.on {
     letter-spacing: .18em;
     text-transform: uppercase;
     color: var(--ac);
-    margin-bottom: 16px
+    margin-bottom: 16px;
 }
 
 .ft-col ul {
     list-style: none;
     padding: 0;
     display: grid;
-    gap: 10px
+    gap: 10px;
 }
 
 .ft-col a {
     display: inline-block;
     color: var(--mu);
     text-decoration: none;
-    transition: color .2s, transform .2s
+    transition: color .2s, transform .2s;
 }
 
 .ft-col a:hover {
     color: var(--tx);
-    transform: translateX(6px)
+    transform: translateX(6px);
 }
 
 .ft-col .soon {
     color: var(--mu);
-    opacity: .6
+    opacity: .6;
 }
 
 .ft-bottom {
@@ -1288,19 +1291,19 @@ nav a.l.on {
     border-top: 2px solid var(--bd);
     padding-top: 20px;
     font-size: .85rem;
-    color: var(--mu)
+    color: var(--mu);
 }
 
 /*----------------misc----------------*/
 .rv {
     opacity: 0;
     transform: translateY(34px);
-    transition: opacity .8s, transform .8s
+    transition: opacity .8s, transform .8s;
 }
 
 .rv.in {
     opacity: 1;
-    transform: none
+    transform: none;
 }
 
 #top {
@@ -1319,7 +1322,7 @@ nav a.l.on {
     pointer-events: none;
     transform: translateY(20px);
     transition: .3s;
-    z-index: 40
+    z-index: 40;
 }
 
 #top:hover{
@@ -1329,7 +1332,7 @@ nav a.l.on {
 #top.show {
     opacity: 1;
     pointer-events: auto;
-    transform: none
+    transform: none;
 }
 
 .prog {
@@ -1339,7 +1342,7 @@ nav a.l.on {
     height: 3px;
     background: var(--ac);
     width: 0;
-    z-index: 60
+    z-index: 60;
 }
 
 #cur {
@@ -1353,34 +1356,34 @@ nav a.l.on {
     mix-blend-mode: difference;
     transform: translate(-50%, -50%);
     transition: width .2s, height .2s;
-    display: none
+    display: none;
 }
 
 #cur.big {
     width: 46px;
-    height: 46px
+    height: 46px;
 }
 
 @media(hover:hover) and (pointer:fine) {
     #cur {
-        display: block
+        display: block;
     }
 }
 
 :focus-visible {
     outline: 3px solid var(--ac2);
-    outline-offset: 3px
+    outline-offset: 3px;
 }
 
 @media(prefers-reduced-motion:reduce) {
     * {
         animation: none !important;
         transition: none !important;
-        scroll-behavior: auto !important
+        scroll-behavior: auto !important;
     }
 
     .rv {
         opacity: 1;
-        transform: none
+        transform: none;
     }
 }
